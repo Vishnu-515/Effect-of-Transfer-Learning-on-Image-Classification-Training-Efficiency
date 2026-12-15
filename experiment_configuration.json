@@ -1,0 +1,32 @@
+{
+    "Project": "Effect of Transfer Learning on Image Classification Training Efficiency",
+    "Model": "resnet18",
+    "Datasets": [
+        "CIFAR10"
+    ],
+    "Training_Methods": [
+        "scratch",
+        "feature_extraction",
+        "fine_tuning"
+    ],
+    "Epochs": 10,
+    "Batch_Size": 64,
+    "Seeds": [
+        42
+    ],
+    "Image_Size": 224,
+    "Optimizer": "AdamW",
+    "Loss_Function": "CrossEntropyLoss",
+    "Scratch_Learning_Rate": 0.001,
+    "Transfer_Head_Learning_Rate": 0.001,
+    "Fine_Tuning_Backbone_Learning_Rate": 0.0001,
+    "Weight_Decay": 0.0001,
+    "Device": "cuda",
+    "GPU": "Tesla T4",
+    "Mixed_Precision": true,
+    "Target_Accuracy": {
+        "CIFAR10": 70.0,
+        "CIFAR100": 40.0,
+        "EuroSAT": 80.0
+    }
+}
